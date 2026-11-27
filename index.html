@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UNFK Business | Business. Without the bullshit.</title>
+<meta name="description" content="There's probably a better business hiding inside yours. Cameron Strachan on building businesses, commercialising ideas and turning what you know into something people want to buy.">
+<meta name="theme-color" content="#111111">
+<meta property="og:title" content="UNFK Business">
+<meta property="og:description" content="There's probably a better business hiding inside yours.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/covers/unfck-your-golf-business.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Ctext x='16' y='24' font-family='Arial,sans-serif' font-weight='700' font-size='22' fill='%23FF7800' text-anchor='middle'%3EU%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/lora-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Anton";src:url(/fonts/anton-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Roboto";src:url(/fonts/roboto-700.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Lora";src:url(/fonts/lora-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+:root{
+  --orange:#FF7800;--ink:#111111;--warm:#F8F6F1;--white:#FFFFFF;--text:#333333;--muted:#5c5c5c;--rule:#e4dfd4;
+  --display:"Anton","Impact","Arial Narrow Bold",sans-serif;
+  --head:"Roboto",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --body:"Lora",Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--warm);color:var(--text);font-family:var(--body);font-size:1.1875rem;line-height:1.72}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+img{max-width:100%}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--white);padding:.6rem 1rem;font-family:var(--head);z-index:10}
+.skip:focus{left:1rem;top:1rem}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+.col{max-width:40rem;margin:0 auto;padding:0 1.5rem}
+
+/* type */
+h1,h2,.title,.price{font-family:var(--display);font-weight:400;text-transform:uppercase;color:var(--ink);letter-spacing:.005em}
+h3,.eyebrow,.btn,.key,.sign-name,.wordmark,footer{font-family:var(--head);font-weight:700}
+h1{font-size:clamp(3rem,10vw,6.25rem);line-height:.95;margin:0 0 1.75rem}
+h2{font-size:clamp(2.25rem,7vw,3.75rem);line-height:1;margin:0 0 1.75rem}
+h3{font-size:1.25rem;line-height:1.3;color:var(--ink);margin:2.75rem 0 .75rem;display:flex;gap:.9rem;align-items:baseline}
+h2+h3{margin-top:0}
+.num{font-family:var(--display);font-weight:400;color:var(--orange);font-size:1.5rem;line-height:1;flex:none}
+p{margin:0 0 .95rem}
+.eyebrow{font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin:0 0 1.5rem}
+.lede{font-size:clamp(1.25rem,2.4vw,1.5rem);line-height:1.45;color:var(--text);margin:0}
+.key{font-size:1.5rem;line-height:1.25;color:var(--ink);margin:2rem 0;padding-left:1.1rem;border-left:6px solid var(--orange)}
+
+/* header */
+.top{background:var(--ink);color:var(--white)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:1.1rem;padding-bottom:1.1rem}
+.wordmark{font-size:1.25rem;letter-spacing:-.01em;text-decoration:none;text-transform:uppercase}
+.top__buy{font-family:var(--head);font-weight:700;font-size:.875rem;color:var(--orange);text-decoration:none;letter-spacing:.04em}
+.top__buy:hover{text-decoration:underline}
+
+/* sections */
+.s{padding:5rem 0;position:relative}
+.s--warm{background:var(--warm)}
+.s--white{background:var(--white)}
+.s--black{background:var(--ink);color:#d9d6cf}
+.s--black h2,.s--black h3,.s--black .eyebrow{color:var(--white)}
+.s--black .key{color:var(--orange);border-left:0;padding:0;font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(2rem,6vw,3rem);line-height:1.02}
+.s--orange{background:var(--orange);color:var(--ink)}
+.s--orange h2,.s--orange .eyebrow,.s--orange .title{color:var(--ink)}
+.s--warm+.s--warm{padding-top:0}
+.s--warm+.s--warm .col{border-top:1px solid var(--rule);padding-top:5rem}
+
+/* subtle dot texture, like the cover */
+.dots{background-image:radial-gradient(circle,rgba(17,17,17,.13) 1.3px,transparent 1.6px);background-size:16px 16px}
+.s--black.dots{background-image:radial-gradient(circle,rgba(255,255,255,.07) 1.3px,transparent 1.6px)}
+
+/* hero */
+.hero{padding-top:4.5rem}
+.hero__grid{display:grid;gap:3rem;align-items:center;margin-bottom:4rem}
+.hero__book img,.feature img,.offer img{display:block;width:100%;height:auto;box-shadow:14px 14px 0 var(--ink)}
+.hero__book{max-width:13rem}
+.flow{max-width:37rem;margin:0 auto}
+@media (min-width:56rem){
+  .hero__grid{grid-template-columns:1fr 18rem;gap:4.5rem}
+  .hero__book{max-width:none;transform:rotate(2deg)}
+}
+
+/* list of things you don't need */
+ul.nope{list-style:none;margin:1.25rem 0 2rem;padding:0;border-top:2px solid var(--ink)}
+ul.nope li{position:relative;padding:.7rem 0 .7rem 2.25rem;border-bottom:1px solid var(--rule);font-family:var(--head);font-weight:700;color:var(--ink);font-size:1.0625rem}
+ul.nope li::before{content:"\00d7";position:absolute;left:.25rem;top:.32rem;color:var(--orange);font-size:1.6rem;line-height:1}
+
+/* orange feature */
+.feature{display:grid;grid-template-columns:1fr 8rem;gap:1.75rem;align-items:center;margin:0 0 2.5rem}
+.title{font-size:clamp(3rem,12vw,5.5rem);line-height:.92;margin:0 0 1.25rem}
+.sub{font-family:var(--head);font-weight:700;font-size:1rem;line-height:1.4;text-transform:uppercase;letter-spacing:.03em;margin:0}
+.feature img{box-shadow:10px 10px 0 var(--ink);transform:rotate(3deg)}
+@media (min-width:40rem){.feature{grid-template-columns:1fr 11rem}}
+.s--orange p{color:var(--ink)}
+
+/* buttons */
+.btn{display:inline-block;margin-top:1rem;background:var(--orange);color:var(--ink);text-decoration:none;padding:1.05rem 1.9rem;font-size:1rem;letter-spacing:.03em;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);transition:transform .08s,box-shadow .08s}
+.btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--ink)}
+.btn--ink{background:var(--ink);color:var(--white);box-shadow:5px 5px 0 rgba(17,17,17,.35)}
+.btn--big{display:block;text-align:center;font-size:1.1875rem;padding:1.2rem 1.5rem;text-transform:uppercase;letter-spacing:.07em;margin-top:1.75rem;box-shadow:6px 6px 0 var(--orange);border-color:var(--ink)}
+.btn--big:hover{box-shadow:3px 3px 0 var(--orange)}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+
+/* offer */
+.offer{max-width:52rem;margin:0 auto;background:var(--warm);color:var(--text);border:3px solid var(--orange);padding:2.25rem 1.5rem;display:grid;gap:2rem;align-items:start}
+.offer img{max-width:11rem;box-shadow:10px 10px 0 var(--ink)}
+.offer h2{color:var(--ink);font-size:clamp(2rem,6vw,3rem);margin-bottom:1.25rem}
+.price{font-size:4.5rem;line-height:1;margin:1.5rem 0 1rem}
+@media (min-width:48rem){.offer{grid-template-columns:13rem 1fr;padding:3rem;gap:3rem}.offer img{max-width:none}}
+
+/* sign-off */
+.sign{margin-top:2.25rem}
+.sign-name{margin:0;font-size:1.25rem;color:var(--ink)}
+.sign-place{color:var(--muted)}
+.ps{margin-top:2.25rem;padding:1.25rem 1.25rem 1.25rem 1.4rem;background:var(--white);border-left:6px solid var(--orange)}
+
+footer{background:var(--ink);color:#bdbab3;font-size:.875rem;letter-spacing:.02em}
+footer .wrap{padding-top:2rem;padding-bottom:2.5rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem}
+footer p{margin:0}
+footer a{color:var(--white)}
+
+/* ---- UNFK Business additions ---- */
+.wordmark{font-family:var(--display);font-weight:400;font-size:1.6rem;letter-spacing:.02em}
+.wordmark i,.hero__art i{font-style:normal;color:var(--orange)}
+.top__call{font-family:var(--head);font-weight:700;font-size:.875rem;color:var(--orange);text-decoration:none;letter-spacing:.04em}
+.top__call:hover{text-decoration:underline}
+
+.hero{padding-top:4.5rem;padding-bottom:5.5rem}
+.hero__grid{display:grid;gap:3rem;align-items:center;margin:0}
+.hero__text{max-width:44rem}
+.hero__text h1{font-size:clamp(3rem,9vw,6rem)}
+.hero__text p{max-width:37rem}
+.hero__art{display:none}
+@media (min-width:60rem){
+  .hero__grid{grid-template-columns:1fr 17rem;gap:4rem}
+  .hero__art{display:flex;align-items:center;justify-content:center;aspect-ratio:3/4;background-color:var(--ink);
+    background-image:radial-gradient(circle,rgba(255,255,255,.09) 1.3px,transparent 1.6px);background-size:16px 16px;
+    box-shadow:14px 14px 0 var(--orange);transform:rotate(2deg)}
+  .hero__art span{font-family:var(--display);color:var(--white);font-size:5.5rem;line-height:1;letter-spacing:.01em}
+}
+.cta{margin-top:1.75rem}
+
+.pair{font-family:var(--display);text-transform:uppercase;color:var(--white);font-size:clamp(1.6rem,4.8vw,2.25rem);line-height:1.08;margin:0 0 .9rem}
+p:not(.pair)+.pair{margin-top:2rem}
+.s--black .pair + p:not(.pair){margin-top:1.75rem}
+
+.lead{max-width:40rem;margin:0 0 3rem}
+.lead h2{margin-bottom:1.25rem}
+.cards{list-style:none;margin:0;padding:0;display:grid;gap:1.25rem;grid-template-columns:1fr}
+.card{background:var(--warm);border-top:4px solid var(--orange);padding:1.75rem 1.5rem 1.5rem}
+.card .num{display:block;font-size:2rem;margin-bottom:.6rem}
+.card h3{display:block;margin:0 0 .6rem;font-size:1.25rem}
+.card p{font-size:1.0625rem;line-height:1.6;margin:0 0 .7rem}
+.card p:last-child{margin-bottom:0}
+@media (min-width:44rem){.cards{grid-template-columns:1fr 1fr}}
+@media (min-width:64rem){.cards--6,.cards--3{grid-template-columns:repeat(3,1fr)}}
+.s--black .card{background:#1c1c1c;color:#d9d6cf}
+.s--black .card h3{color:var(--white)}
+#work .lead,#help .lead{text-align:left}
+#help .cta,#work .cta{margin:2.5rem 0 0}
+
+.feature{grid-template-columns:1fr;gap:2.5rem;max-width:58rem;margin:0 auto}
+.feature img{max-width:13rem;transform:rotate(3deg)}
+.feature h2{font-size:clamp(1.5rem,3.6vw,2rem);line-height:1.05;margin-bottom:1.75rem;padding-bottom:1.25rem;border-bottom:3px solid var(--ink)}
+.feature .title{font-size:clamp(2.75rem,9vw,4.5rem);margin:0 0 1rem}
+.feature .sub{margin-bottom:1.75rem}
+.s--orange .btn{background:var(--ink);color:var(--white);box-shadow:5px 5px 0 rgba(17,17,17,.35)}
+@media (min-width:52rem){.feature{grid-template-columns:1fr 15rem;gap:4rem}.feature img{max-width:none}}
+
+.letter{max-width:44rem;margin:0 auto;background:var(--white);border:3px solid var(--ink);box-shadow:12px 12px 0 var(--orange);padding:2.5rem 1.5rem}
+@media (min-width:44rem){.letter{padding:3rem 3.25rem}}
+
+.sign-role{margin:0;color:var(--ink)}
+
+/* ---- /call ---- */
+.call-hero{padding-bottom:5rem}
+.call-hero h1{font-size:clamp(2.75rem,8vw,4.75rem)}
+.qform{max-width:44rem;margin:0 auto;background:var(--warm);color:var(--text);border:3px solid var(--orange);padding:2.25rem 1.5rem}
+.qform h2{color:var(--ink);margin-bottom:1.75rem}
+.qform label,.qform legend{display:block;font-family:var(--head);font-weight:700;font-size:.9375rem;color:var(--ink);margin:0 0 1.25rem}
+.qform input[type=text],.qform input[type=email],.qform input[type=url],.qform textarea{display:block;width:100%;margin-top:.45rem;padding:.8rem .9rem;font:inherit;font-family:var(--body);font-weight:400;font-size:1.0625rem;color:var(--ink);background:var(--white);border:2px solid var(--ink);border-radius:0}
+.qform textarea{resize:vertical;min-height:7rem}
+.qform input:focus,.qform textarea:focus{outline:3px solid var(--orange);outline-offset:1px}
+.qform fieldset{border:0;padding:0;margin:0 0 1.25rem}
+.qform legend{margin-bottom:.6rem}
+.qform .choice{display:flex;gap:.7rem;align-items:flex-start;font-family:var(--body);font-weight:400;font-size:1.0625rem;margin:0 0 .55rem;cursor:pointer}
+.qform .choice input{margin-top:.35rem;accent-color:var(--orange);width:1.05rem;height:1.05rem;flex:none}
+.qform .opt{font-weight:400;color:var(--muted)}
+.qform .btn--big{width:100%;cursor:pointer;font-family:var(--head);font-weight:700}
+.qform .small{font-size:.9375rem;color:var(--muted);margin:1rem 0 0;text-align:center}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.row2{display:grid;gap:0 1.25rem}
+@media (min-width:40rem){.row2{grid-template-columns:1fr 1fr}.qform{padding:3rem}}
+
+/* ---- /call sales page ---- */
+ul.ticks{list-style:none;margin:1.25rem 0 2rem;padding:0;border-top:2px solid var(--ink)}
+ul.ticks li{position:relative;padding:.7rem 0 .7rem 2rem;border-bottom:1px solid var(--rule);font-family:var(--head);font-weight:700;color:var(--ink);font-size:1.0625rem;line-height:1.45}
+ul.ticks li::before{content:"";position:absolute;left:.2rem;top:1.2rem;width:.6rem;height:.6rem;background:var(--orange)}
+.s--black .pair{margin:0 0 .6rem}
+.book-card{max-width:40rem;margin:0 auto;background:var(--warm);border:3px solid var(--ink);box-shadow:14px 14px 0 var(--ink);padding:2.5rem 1.5rem}
+.book-card h2{margin-bottom:.75rem}
+.book-card .who{font-family:var(--head);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.875rem;color:var(--ink);margin:0 0 1.5rem}
+ul.incl{list-style:none;margin:0 0 1.5rem;padding:0}
+ul.incl li{position:relative;padding:.5rem 0 .5rem 2rem;border-bottom:1px solid var(--rule);color:var(--ink);font-size:1.0625rem}
+ul.incl li::before{content:"\2713";position:absolute;left:.15rem;top:.45rem;color:var(--orange);font-family:var(--head);font-weight:700}
+.book-card .price{font-size:4.5rem;margin:1.25rem 0 .25rem}
+.book-card .btn--big{margin-top:1.25rem;box-shadow:6px 6px 0 var(--ink)}
+.book-card .small{font-size:.9375rem;color:var(--muted);margin:1.5rem 0 0}
+@media (min-width:40rem){.book-card{padding:3rem}}
+.call-hero .lede{margin-bottom:2rem}
+.s--orange .book-card .btn{background:var(--orange);color:var(--ink);border-color:var(--ink)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="wordmark" href="/" aria-label="UNFK Business home">UNFK<i>.</i> Business</a><a class="top__call" href="/call/">Book a conversation &rarr;</a></div></header>
+<main id="main">
+<section class="s s--warm hero"><div class="wrap"><div class="hero__grid"><div class="hero__text"><p class="eyebrow">BUSINESS. WITHOUT THE BULLSHIT.</p>
+<h1>There's probably a better business hiding inside yours.</h1>
+<p>I've spent more than 25 years figuring out how to build businesses, commercialise ideas and turn what I know into something people want to buy.</p>
+<p>I've made some spectacular mistakes.</p>
+<p>Had some rather remarkable successes.</p>
+<p>And learned an enormous amount along the way.</p>
+<p>What I've discovered might change the way you think about your business.</p>
+<p class="cta"><a class="btn" href="#help">Explore what's possible</a></p></div><div class="hero__art" aria-hidden="true"><span>UNFK<i>.</i></span></div></div></div></section>
+
+<section class="s s--white"><div class="col"><h2>Most people don't believe what I do for a living.</h2>
+<p>Even experienced marketing professionals struggle to get their heads around it.</p>
+<p>I write little books about golf.</p>
+<p>I sell them on the internet.</p>
+<p>And those little books and related products have generated millions of dollars in sales from my home in Queensland, Australia.</p>
+<p>Last year, my business turned over more than half a million US dollars.</p>
+<p>In its best year, it was close to $900,000.</p>
+<p>Around 50,000 people from all over the world have bought something from me.</p>
+<p>I once explained my business to one of the Sharks from Shark Tank Australia.</p>
+<p>He couldn't believe it.</p>
+<p>His advice?</p>
+<p>Keep doing it.</p>
+<p>But here's something that might surprise you.</p>
+<p>I've probably spent as much time studying business as I have studying golf.</p>
+<p>I've read the books. Bought the courses. Worked with some incredibly clever marketing people. Spent considerable amounts of my own money on advertising, technology, product development and experimenting with different business ideas.</p>
+<p>I'm not a business guru.</p>
+<p>But I've got some runs on the board.</p></div></section>
+
+<section class="s s--black dots"><div class="col"><h2>I see business differently.</h2>
+<p>For much the same reason I see golf differently.</p>
+<p>I think most people make things unnecessarily complicated.</p>
+<p>They keep adding things.</p>
+<p>More technology. More products. More staff. More marketing strategies. More work.</p>
+<p>And sometimes, none of it addresses the actual problem.</p>
+<p>I'm interested in finding a better way.</p>
+<p class="pair">I'm interested in what works, not what's fashionable.</p>
+<p class="pair">Customers, not followers.</p>
+<p class="pair">Assets, not endless activity.</p>
+<p class="pair">Commercial results, not vanity metrics.</p>
+<p>And businesses that give their owners more freedom rather than taking it away.</p>
+<p>I don't think you need to build a $100 million business to be successful.</p>
+<p>But I do think an awful lot of businesses could be doing considerably better than they are.</p></div></section>
+
+<section class="s s--warm"><div class="col"><h2>I see opportunities everywhere.</h2>
+<p>I have a mate who owns a golf shop.</p>
+<p>When I look at his business, I see all sorts of opportunities involving online marketing, customer relationships, product development and artificial intelligence.</p>
+<p>I can look at a golf course and start thinking about additional revenue streams.</p>
+<p>I can talk to a tennis coach and wonder what we could do with the knowledge they've accumulated over 30 years.</p>
+<p>I've even written a book for Wimbledon champion Pat Cash.</p>
+<p>But you certainly don't need to be in the sporting world.</p>
+<p>Perhaps you've got an established business that isn't performing as well as you'd like.</p>
+<p>Perhaps you've got a brilliant idea but don't know what to do with it.</p>
+<p>Perhaps you've spent decades accumulating knowledge and expertise and have never seriously considered what it might be worth.</p>
+<p>Or perhaps you're simply wondering what else is possible.</p>
+<p>That's the stuff I find interesting.</p></div></section>
+
+<section class="s s--white" id="help"><div class="wrap"><div class="lead"><h2>Some of the things I can help you with.</h2>
+</div><ul class="cards cards--6"><li class="card"><span class="num">01</span><h3>Business Ideas &amp; Opportunities</h3><p>Taking a fresh look at what you're doing, identifying opportunities you might have overlooked and figuring out what could be done differently.</p></li><li class="card"><span class="num">02</span><h3>Books &amp; Intellectual Property</h3><p>Turning your knowledge, experience and ideas into books, digital products and valuable commercial assets.</p></li><li class="card"><span class="num">03</span><h3>Marketing &amp; Growth</h3><p>Developing better offers, websites, sales systems, advertising strategies and customer relationships.</p></li><li class="card"><span class="num">04</span><h3>AI &amp; Technology</h3><p>Finding practical ways to use modern technology to reduce costs, simplify your operations and create new opportunities.</p></li><li class="card"><span class="num">05</span><h3>Product Development</h3><p>Taking an idea and turning it into something people actually want to buy.</p></li><li class="card"><span class="num">06</span><h3>Building a Business</h3><p>For the right people and the right projects, we can go considerably further and help develop and build the business itself.</p></li></ul></div></section>
+
+<section class="s s--orange dots"><div class="wrap"><div class="feature"><div><h2>The little book that explains a lot of what I've discovered.</h2>
+<h3 class="title">UnF#ck<br>Your Golf<br>Business</h3><p class="sub">The No-BS Blueprint for Building a Real Golf Business - Without Fame, Followers, or Fancy Tech.</p>
+<p>I've put much of what I've learned over the last 25 years into a little book.</p>
+<p>The mistakes. The breakthroughs. The marketing. The numbers. The business model. And some of the extraordinary opportunities that have opened up with AI.</p>
+<p>Despite the name, you don't need to be in the golf industry.</p>
+<p>The principles can be applied to all sorts of businesses.</p>
+<p>If you're curious about what I've done, how I've done it and what you might be able to do with your own business or ideas, this is a pretty good place to start.</p>
+<p class="cta"><a class="btn" href="https://unfkmedia.com/golf-business/">Discover the book</a></p></div><img src="/covers/unfck-your-golf-business.jpg" width="600" height="900" alt="Cover of UnF#ck Your Golf Business by Cameron Strachan" loading="lazy"></div></div></section>
+
+<section class="s s--black dots" id="work"><div class="wrap"><div class="lead"><h2>Let's build something interesting.</h2>
+<p>One of my favourite things to do is talk about business.</p>
+<p>I love hearing people's ideas.</p>
+<p>I love looking at an existing business and figuring out what else could be done with it.</p>
+<p>And I particularly enjoy working with people who are open-minded enough to think differently.</p>
+<p>There are several ways we can work together.</p></div><ul class="cards cards--3"><li class="card"><span class="num">01</span><h3>The Conversation</h3><p>Tell me about your business, your idea or what you're trying to accomplish.</p><p>I'll tell you what I see, where I think the opportunities are and what I'd be doing if I were in your shoes.</p><p>Sometimes, an interesting conversation is all you need.</p></li><li class="card"><span class="num">02</span><h3>The Deep Dive</h3><p>A considerably more involved exploration of your business.</p><p>We'll look closely at your existing assets, your products, your customers, your marketing and the opportunities available to you.</p><p>The objective is to develop a clear, practical strategy for what comes next.</p></li><li class="card"><span class="num">03</span><h3>The Build</h3><p>Perhaps you've got the knowledge, the experience and the idea, but you don't want to spend the next ten years figuring everything out.</p><p>For selected projects, we can help you develop your intellectual property, create your products, build your website, establish your marketing systems and take your idea to market.</p><p>Rather than simply telling you what to do, we help you do it.</p></li></ul><p class="cta"><a class="btn" href="/call/">Explore working with me</a></p></div></section>
+
+<section class="s s--warm" id="letter"><div class="wrap"><div class="letter"><h2>An interesting business idea. Once a week.</h2>
+<p>I spend an extraordinary amount of time thinking about business, marketing, AI and commercial opportunities.</p>
+<p>And from time to time, I discover something worth sharing.</p>
+<p>My weekly UNFK Business Letter is where I share those ideas.</p>
+<p>Sometimes it's a marketing experiment.</p>
+<p>Sometimes it's something I've figured out with AI.</p>
+<p>Sometimes it's a business opportunity I've noticed.</p>
+<p>And sometimes it's another expensive mistake I've made that you might be able to avoid.</p>
+<p>Real business ideas from someone who's actually running a business.</p>
+<p class="cta"><a class="btn" href="LETTER-SIGNUP-NEEDED">Join the UNFK Business Letter</a></p></div></div></section>
+
+<section class="s s--warm last"><div class="col"><h2>One last thing.</h2>
+<p>I love golf.</p>
+<p>I love writing.</p>
+<p>I love learning.</p>
+<p>And I love business.</p>
+<p>I'm not particularly interested in building an empire, becoming famous or employing hundreds of people.</p>
+<p>I'm interested in building good businesses.</p>
+<p>Interesting businesses.</p>
+<p>Profitable businesses.</p>
+<p>Businesses that allow people to make a good living doing something they genuinely enjoy.</p>
+<p>If that sounds like your sort of thing, perhaps we should talk.</p>
+<p class="sign">Go for it,</p>
+<p class="sign-name">Cameron Strachan</p>
+<p class="sign-role">Founder, UNFK Business</p>
+<p class="sign-place">Queensland, Australia</p></div></section>
+</main>
+<footer><div class="wrap"><p>&copy; 2026 UNFK Media LLC &middot; Sheridan, Wyoming, USA</p><p><a href="mailto:help@unfk.golf">help@unfk.golf</a></p></div></footer>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<section class="s s--warm hero call-hero"><div class="col">
+<p class="eyebrow">UNFK. Business | Private consulting</p>
+<h1>Thanks. Let's get started.</h1>
+<p>Before our conversation, I'll ask you to tell me a little about yourself, your business and what you're trying to accomplish.</p>
+<p>That gives me some time to get familiar with what you're doing and start thinking about it.</p>
+<p class="cta"><a class="btn" href="#questionnaire">Fill in the questionnaire</a></p>
+</div></section>
+
+<section class="s s--black dots" id="questionnaire"><div class="wrap">
+<form class="qform" action="https://api.web3forms.com/submit" method="POST">
+  <h2>The questionnaire</h2>
+  <input type="hidden" name="access_key" value="WEB3FORMS-KEY-NEEDED">
+  <input type="hidden" name="subject" value="Private session questionnaire (paid client)">
+  <input type="hidden" name="from_name" value="UNFK Business">
+  <input type="hidden" name="redirect" value="https://business.unfk.golf/call/thanks/">
+  <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+  <div class="row2">
+    <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+    <label>Email <span class="opt">(the one you paid with)</span><input type="email" name="email" autocomplete="email" required></label>
+  </div>
+  <div class="row2">
+    <label>Where are you based?<input type="text" name="location" placeholder="City, country" required></label>
+    <label>Website <span class="opt">(if you have one)</span><input type="url" name="website" placeholder="https://"></label>
+  </div>
+  <fieldset>
+    <legend>Which best describes you?</legend>
+    <label class="choice"><input type="radio" name="stage" value="I have an established business" required> I have an established business</label>
+    <label class="choice"><input type="radio" name="stage" value="I have an idea I haven't started yet"> I have an idea I haven't started yet</label>
+    <label class="choice"><input type="radio" name="stage" value="I have knowledge or expertise I want to turn into something"> I have knowledge or expertise I want to turn into something</label>
+    <label class="choice"><input type="radio" name="stage" value="I have a product idea"> I have a product idea</label>
+  </fieldset>
+  <label>Tell me about yourself and your business or idea<textarea name="business" rows="5" required></textarea></label>
+  <label>What's working, and what isn't?<textarea name="working" rows="4"></textarea></label>
+  <label>What are you trying to accomplish?<textarea name="goal" rows="4" required></textarea></label>
+  <label>When suits you for our call? <span class="opt">(days, times and your time zone)</span><textarea name="availability" rows="3" required></textarea></label>
+  <button class="btn btn--big" type="submit">Send it to Cameron</button>
+</form>
+</div></section>
